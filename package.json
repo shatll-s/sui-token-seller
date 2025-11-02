@@ -1,0 +1,27 @@
+{
+  "name": "hash-seller",
+  "version": "1.0.0",
+  "description": "Automatic HASH token seller with liquidity protection",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hash",
+    "sui",
+    "dex",
+    "trading"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mysten/sui": "^1.14.2",
+    "@types/node": "^22.10.2",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.2",
+    "winston": "^3.17.0"
+  }
+}

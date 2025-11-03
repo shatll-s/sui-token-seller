@@ -30,7 +30,7 @@ export class Trader {
       //   pool: this.config.dex.poolId,
       //   amountIn,
       //   minAmountOut,
-      //   coinTypeA: `${this.config.hashContract}::hash::HASH`,
+      //   coinTypeA: `${this.config.token.contract}::hash::HASH`,
       //   coinTypeB: USDC_TYPE
       // })
 

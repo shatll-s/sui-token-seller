@@ -1,5 +1,5 @@
 {
-e  "name": "sui-token-seller",
+  "name": "sui-token-seller",
   "version": "1.0.0",
   "description": "Automatic token seller for Sui blockchain with liquidity protection",
   "main": "dist/index.js",

@@ -62,7 +62,7 @@ export class AutoSeller {
   private async checkAndSell(): Promise<void> {
     try {
       // Get HASH balance
-      const hashBalance = await this.wallet.getHashBalance(this.config.hashContract)
+      const hashBalance = await this.wallet.getHashBalance(this.config.token.contract)
       const hashBalanceAmount = hashBalance / 1e9
 
       if (hashBalance === 0) {
@@ -111,7 +111,7 @@ export class AutoSeller {
   }
 
   private async logBalances(): Promise<void> {
-    const hashBalance = await this.wallet.getHashBalance(this.config.hashContract)
+    const hashBalance = await this.wallet.getHashBalance(this.config.token.contract)
     const suiBalance = await this.wallet.getSuiBalance()
 
     this.logger.info(`💰 Balances:`)

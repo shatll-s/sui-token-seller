@@ -1,7 +1,11 @@
 export interface Config {
   mnemonic: string
   rpcUrl: string
-  hashContract: string
+  token: {
+    name: string
+    contract: string
+    decimals: number
+  }
   trading: {
     minPriceUsd: number
     batchSize: number

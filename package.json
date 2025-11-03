@@ -1,7 +1,7 @@
 {
-  "name": "hash-seller",
+e  "name": "sui-token-seller",
   "version": "1.0.0",
-  "description": "Automatic HASH token seller with liquidity protection",
+  "description": "Automatic token seller for Sui blockchain with liquidity protection",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
